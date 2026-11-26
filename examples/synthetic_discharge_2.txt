@@ -1,0 +1,20 @@
+Service: MEDICINE
+ 
+Allergies: 
+No Known Allergies / Adverse Drug Reactions
+ 
+Brief Hospital Course:
+SYNTHETIC EXAMPLE - not a real patient. Admitted with community acquired pneumonia. Treated with ceftriaxone and azithromycin, transitioned to oral cefpodoxime. Blood sugars elevated; home metformin continued and glargine started.
+ 
+Discharge Medications:
+1. Cefpodoxime Proxetil 200 mg PO Q12H Duration: 5 Days 2. MetFORMIN (Glucophage) 500 mg PO BID 3. Insulin Glargine 10 Units Bedtime 4. Acetaminophen 650 mg PO Q6H:PRN fever or pain
+ 
+Discharge Diagnosis:
+Community acquired pneumonia
+Type 2 diabetes
+ 
+Discharge Instructions:
+You were treated for a lung infection (pneumonia). Please finish all of the antibiotic. Check your blood sugar before meals. Return if you have fever above 101 F or worsening cough.
+ 
+Followup Instructions:
+Primary care doctor in 1 week.

@@ -1,0 +1,13 @@
+pandas>=2.0
+numpy>=1.24
+matplotlib>=3.7
+pyarrow>=12
+google-cloud-bigquery>=3.10
+google-cloud-bigquery-storage>=2.20
+google-cloud-storage>=2.10
+db-dtypes>=1.1
+# local LLM (GPU)
+vllm==0.9.2        # optional; falls back to transformers
+transformers>=4.51
+torch
+tqdm

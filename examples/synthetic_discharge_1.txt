@@ -1,0 +1,50 @@
+ 
+Name:  ___                 Unit No:   ___
+ 
+Admission Date:  ___              Discharge Date:   ___
+ 
+Service: MEDICINE
+ 
+Allergies: 
+Penicillins
+ 
+Chief Complaint:
+Shortness of breath
+ 
+History of Present Illness:
+SYNTHETIC EXAMPLE - not a real patient. 68 year old with heart failure presenting with 3 days of worsening dyspnea and leg swelling.
+ 
+Brief Hospital Course:
+Patient admitted with acute on chronic systolic heart failure exacerbation. Diuresed with IV furosemide with good response, weight down 4 kg. Transitioned to oral furosemide 40 mg daily. Metoprolol continued. Potassium was low at 3.2 and was repleted; started on potassium chloride. Echo showed EF 30%.
+ 
+Medications on Admission:
+1. Furosemide 20 mg PO DAILY 
+2. Metoprolol Succinate XL 25 mg PO DAILY 
+ 
+Discharge Medications:
+1. Furosemide 40 mg PO DAILY 
+RX *furosemide 40 mg 1 tablet(s) by mouth daily Disp #*30 Tablet Refills:*0 
+2. Metoprolol Succinate XL 25 mg PO DAILY 
+3. Potassium Chloride 20 mEq PO DAILY 
+4. Aspirin 81 mg PO DAILY 
+ 
+Discharge Disposition:
+Home
+ 
+Discharge Diagnosis:
+Acute on chronic systolic heart failure
+Hypokalemia
+ 
+Discharge Condition:
+Mental Status: Clear and coherent.
+Activity Status: Ambulatory - Independent.
+ 
+Discharge Instructions:
+Dear Mr. ___,
+You were admitted because of fluid build-up from your heart failure. We gave you medicine to remove fluid.
+- Weigh yourself every morning. Call your doctor if your weight goes up more than 3 lbs in a day or 5 lbs in a week.
+- Limit salt to less than 2 grams a day.
+- Come back to the emergency room if you have chest pain or trouble breathing.
+ 
+Followup Instructions:
+Cardiology clinic in 1 week. Blood test for potassium in 3 days.
