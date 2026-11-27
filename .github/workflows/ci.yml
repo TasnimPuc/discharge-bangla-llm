@@ -7,5 +7,5 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.11"}
-      - run: pip install pandas numpy matplotlib pyarrow pytest
+      - run: pip install pandas numpy matplotlib pyarrow pytest ipython
       - run: python -m pytest -q   # parser + hallucination checks + pipeline with a fake LLM
