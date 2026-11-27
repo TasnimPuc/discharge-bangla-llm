@@ -1,5 +1,7 @@
 # Discharge Summary → Bangla Patient Instructions (Local LLM)
 
+![repo health](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/TasnimPuc/bd-rooftop-solar-calculator/main/.github/health/badge.json)
+
 Turns MIMIC-IV-Note discharge summaries into simple **Bangla** instructions for patients: what happened,
 which medicines to take and when, when to follow up, and when to come back urgently. It uses a **locally
 run** 8B LLM (Qwen3-8B by default, or Llama-3.1-8B). Bangla is a low-resource language for clinical text
