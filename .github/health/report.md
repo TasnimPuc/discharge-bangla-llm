@@ -1,21 +1,21 @@
 # Repo health: [TasnimPuc/discharge-bangla-llm](https://github.com/TasnimPuc/discharge-bangla-llm)
 
-**Score 51/100 · grade D**  
-![health](https://img.shields.io/badge/health-51%2F100-orange)  
-_2026-12-07T04:42Z · window 90 days · 21 API calls_
+**Score 52/100 · grade D**  
+![health](https://img.shields.io/badge/health-52%2F100-orange)  
+_2026-12-14T05:11Z · window 90 days · 21 API calls_
 
 | Area | Score | |
 |---|---:|---|
-| Activity | 20.5/25 | `████████░░` |
+| Activity | 20.9/25 | `████████░░` |
 | Community files | 10/20 | `█████░░░░░` |
 | Issue/PR responsiveness | 10/20 | `█████░░░░░` |
-| CI & dependency updates | 8.2/15 | `█████░░░░░` |
+| CI & dependency updates | 8.7/15 | `██████░░░░` |
 | Releases | 0/10 | `░░░░░░░░░░` |
 | Bus factor | 2/10 | `██░░░░░░░░` |
 
 ## Findings
 
-- 🟠 CI success rate on default branch only 38%.
+- 🟠 CI success rate on default branch only 44%.
 - 🟡 Missing contributing.
 - 🟡 Missing code of conduct.
 - 🟡 Missing issue template.
@@ -30,8 +30,8 @@ _2026-12-07T04:42Z · window 90 days · 21 API calls_
 |---|---|
 | Stars / forks | 0 / 0 |
 | Language · licence | Jupyter Notebook · MIT |
-| Days since last push | 7.0 |
-| Commits (90 d / 365 d) | 8 / 8 |
+| Days since last push | 7.02 |
+| Commits (90 d / 365 d) | 9 / 9 |
 | Active authors (90 d / 365 d) | 1 / 1 |
 | Bus factor (50% of commits, 365 d) | 1 |
 | Open issues · stale (>180 d) | 0 · 0 |
@@ -39,7 +39,7 @@ _2026-12-07T04:42Z · window 90 days · 21 API calls_
 | Median days to close issue (180 d) | — |
 | Open PRs · merged (90 d) | 0 · 0 |
 | Median days to merge PR (180 d) | — |
-| Workflows · CI success (last 8 runs) | 2 · 38% |
+| Workflows · CI success (last 9 runs) | 2 · 44% |
 | Dependency bot | — |
 | Releases · last · median gap | 0 · — · — |
 
